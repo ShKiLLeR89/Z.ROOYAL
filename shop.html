@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>فروشگاه Z.ROOYAL — کیبورد تستر و بازی ترسناک سکوت</title>
-<meta name="description" content="فروشگاه رسمی Z.ROOYAL؛ برنامه کیبورد تستر (Keyboard Tester) رایگان و بدون نصب برای تست کلیدها روی هر مرورگر + بازی ترسناک سکوت با کنترل میکروفون — دانلود به‌زودی.">
+<meta name="description" content="فروشگاه رسمی Z.ROOYAL؛ برنامه کیبورد تستر (Keyboard Tester) رایگان و بدون نصب برای تست کلیدها روی هر مرورگر + بازی ترسناک سکوت با کنترل میکروفون — دانلود رایگان.">
 <meta name="author" content="Z.ROOYAL">
 <meta name="theme-color" content="#050608">
 <meta property="og:type" content="website">
@@ -449,6 +449,32 @@ footer{background:#030406;border-top:1px solid var(--line-soft);margin-top:40px}
   html{scroll-behavior:auto}
 }
 
+/* ---- hero promo strip (announcement) ---- */
+.hero-promo{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 28px;padding:14px 20px;border:1px solid rgba(212,175,55,.35);background:rgba(212,175,55,.08);border-radius:16px;font-size:14.5px;color:#e8eaee}
+.hero-promo .hp-new{background:var(--grad-gold);color:#111;font-weight:800;padding:4px 14px;border-radius:30px;font-size:12.5px;white-space:nowrap}
+.hero-promo p{margin:0;line-height:1.9}
+.hero-promo b,.hero-promo a{color:var(--gold-soft);text-decoration:none;font-weight:700}
+.hero-promo .hp-sep{width:1px;height:18px;background:var(--line);flex-shrink:0}
+
+/* ---- game guide box (shop) ---- */
+.guide-box{margin-top:26px;border:1px solid var(--line);background:rgba(255,255,255,.02);border-radius:16px;padding:22px 24px}
+.guide-box h3{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--gold-soft);margin-bottom:16px}
+.guide-box h3 svg{width:20px;height:20px;flex-shrink:0}
+.guide-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:11px}
+.guide-list li{position:relative;padding-right:22px;font-size:14.5px;color:#c9cdd6;line-height:1.9}
+.guide-list li::before{content:'';position:absolute;right:0;top:12px;width:8px;height:8px;border-radius:2px;background:var(--gold-2);transform:rotate(45deg)}
+.guide-list b{color:var(--gold-soft)}
+@media(max-width:640px){
+  .hero-promo{padding:12px 14px;font-size:13.5px;gap:10px}
+  .hero-promo .hp-sep{display:none}
+  .guide-box{padding:18px 16px}
+  .guide-list li{font-size:13.5px;padding-right:18px}
+}
+.yt-note{color:var(--gold-soft);font-size:14.5px;margin-top:22px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;line-height:1.9}
+.yt-note svg{width:22px;height:22px;flex-shrink:0}
+.yt-note b{color:var(--gold-soft);font-weight:800}
+@media(max-width:640px){.yt-note{font-size:13.5px}}
+
 </style>
 </head>
 <body>
@@ -507,12 +533,13 @@ footer{background:#030406;border-top:1px solid var(--line-soft);margin-top:40px}
       <div class="p-visual">
         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050608'/%3E%3Cellipse cx='32' cy='30' rx='17' ry='21' fill='%23d9dfeb'/%3E%3Cellipse cx='25' cy='26' rx='4' ry='6' fill='%23050608'/%3E%3Cellipse cx='39' cy='26' rx='4' ry='6' fill='%23050608'/%3E%3Cellipse cx='32' cy='42' rx='5' ry='8' fill='%23a01c14'/%3E%3C/svg%3E" alt="آیکن بازی سکوت">
         <span class="chip gold">محصول رسمی Z.ROOYAL</span>
-        <span class="chip dark">بازی ترسناک آنلاین</span>
+        <span class="chip dark">منتشر شد — دانلود رایگان</span>
       </div>
       <div>
         <h2>بازی <span>سکوت</span></h2>
         <p class="genre">ترسناک | اول‌شخص | مبتنی بر میکروفون | تک‌نفره | اجرای مستقیم روی مرورگر</p>
         <p style="color:#b4b9c4;font-size:15.5px;text-align:justify">در «سکوت»، صدای تو هم سلاح است و هم نقطه‌ضعف. جایی که هستی مهم نیست — جنگل تاریک، قبرستان، فروشگاه متروکه، خانه‌ی نفرین‌شده یا بیمارستان — تنها قانون این است: <b style="color:var(--gold-soft)">جیغ بزنی، می‌بازی.</b> میکروفون، صدای واقعی تو را گوش می‌دهد و موجودات این دنیا، کوچک‌ترین صدایی را پیدا می‌کنند. یادداشت‌ها را پیدا کن، مسیر فرار را باز کن و مهم‌تر از همه... ساکت بمان.</p>
+        <p style="color:#b4b9c4;font-size:15.5px;text-align:justify;margin-top:10px"><b style="color:var(--gold-soft)">بازی «سکوت» به درد کی می‌خوره؟</b> اگر عاشق بازی‌های ترسناک و هیجانی هستی، اگر دوست داری اعصاب و سکوتت محک بخوره، یا اگر استریمر و سازنده‌ی محتوا هستی و دنبال بازی‌ای می‌گردی که واکنش‌ها و ترسیدن‌های واقعیت برای بیننده‌ها جذاب باشه، «سکوت» دقیقاً برای تو ساخته شده. چالش با دوستان هم جذابه: ببینید کی می‌تونه بیشتر از همه ساکت بمونه! فقط یادت باشه بازی به میکروفون نیاز داره و برای افراد زیر ۱۸ سال توصیه نمی‌شه.</p>
         <ul class="features-list">
           <li><b>۱۰ مرحله وحشت</b> در فضاهای متنوع: جنگل، قبرستان، فروشگاه، خانه، بیمارستان و هر چیزی که فکرش را بکنی</li>
           <li>مکانیک انحصاری <b>کنترل با میکروفون</b> — صدای واقعی تو بخشی از بازی است</li>
@@ -522,17 +549,30 @@ footer{background:#030406;border-top:1px solid var(--line-soft);margin-top:40px}
         </ul>
         <div class="specs">
           <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="12" rx="4"/><line x1="7" y1="11" x2="7" y2="15"/><line x1="5" y1="13" x2="9" y2="13"/><circle cx="16" cy="12" r="1"/><circle cx="18.5" cy="14.5" r="1"/></svg> <span>ژانر: <b>ترسناک / بقا</b></span></div>
-          <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> <span>پلتفرم: <b>مرورگر</b></span></div>
+          <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> <span>پلتفرم: <b>ویندوز</b></span></div>
           <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg> <span>کنترل: <b>میکروفون + کیبورد</b></span></div>
           <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> <span>حالت بازی: <b>تک‌نفره</b></span></div>
           <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> <span>رده سنی: <b>+۱۸</b></span></div>
           <div class="spec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg> <span>پیشنهاد: <b>هدفون و تاریکی</b></span></div>
         </div>
-        <div class="soon-wrap">
-          <button class="btn btn-gold" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> دانلود بازی</button>
-          <span class="soon-badge"><i></i> دانلود بازی به‌زودی منتشر می‌شود</span>
+        <div class="guide-box">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> راهنمایی‌های بازی</h3>
+          <ul class="guide-list">
+            <li><b>جیغغغغ اصلاً نزن!</b> — کوچک‌ترین صدای تو، اون رو بیدار می‌کنه.</li>
+            <li><b>اون روی تمامی حرکات تو می‌بینه</b> — فکر نکن تاریکی یا پشت دیوار از چشمش مخفی می‌شی.</li>
+            <li><b>اون منتظر اینه که تو سرگرم بشی</b> — وقتی حواست پرت می‌شه، همون لحظه حمله می‌کنه؛ همیشه هوشیار باش.</li>
+            <li><b>راه ساده برای فرار و وقت خریدن:</b> وقتی اومد، دکمه <b style="direction:ltr;display:inline-block">V</b> رو بزن تا فلش دوربین عکاسی روی اون رو بگیره و بتونی از دستش فرار کنی و وقت بخری.</li>
+            <li><b>عکس گرفتن از جن‌ها:</b> می‌تونی دکمه <b style="direction:ltr;display:inline-block">Q</b> رو بزنی تا از جن‌ها عکس بگیری.</li>
+          </ul>
         </div>
-        <p style="font-size:13.5px;color:var(--muted);margin-top:18px">زمان دقیق انتشار بعد از تکمیل مراحل نهایی در بخش اخبار و کانال تلگرام اعلام خواهد شد.</p>
+        <p class="yt-note"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg> برای توضیحات بیشتر، <b>ویدیوی روز جمعه</b> در کانال یوتیوب <b style="direction:ltr;display:inline-block">Z.ROOYAL</b> رو از دست نده؛ همه‌ی نکات و راهنمایی‌های کامل بازی اونجا گفته می‌شه.</p>
+        <div class="soon-wrap">
+          <!-- لینک دانلود بازی سکوت را اینجا قرار بده -->
+          <a class="btn btn-gold" href="https://cdn.imgurl.ir/uploads/l11205_.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> دانلود رایگان بازی</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@Z.ROOYAL" target="_blank" rel="noopener">ویدیو توضیحات (روز جمعه)</a>
+          <span class="soon-badge"><i></i> بازی منتشر شد — دانلود رایگان</span>
+        </div>
+        <p style="font-size:13.5px;color:var(--muted);margin-top:18px">کافیه روی دکمه‌ی دانلود بزنی تا فایل بازی رو بگیری؛بعد فایل رو در سیستمت اجرا کن و وارد دنیای سکوت بشو.</p>
       </div>
     </div>
 
@@ -540,7 +580,7 @@ footer{background:#030406;border-top:1px solid var(--line-soft);margin-top:40px}
 
     <div class="cta-band reveal" style="margin-top:70px">
       <h2>جرئت داری <span>ساکت بمونی؟</span></h2>
-      <p>تا انتشار بازی، استریم‌ها و ویدیوهای آماده‌سازی «سکوت» را در وبلاگ‌های ما دنبال کن.</p>
+      <p>بازی منتشر شد؛ ویدیوی توضیحات روز جمعه رو از یوتیوب دنبال کن و در استریم‌های کیک هم با ما بازی کن.</p>
       <div class="row">
         <a class="btn btn-gold" href="https://kick.com/z-rooyal" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3h4v4h4V3h3v7h-3v4h3v7h-3v-4h-4v4h-4v-7h4v-4h-4z"/></svg> استریم کیک</a>
         <a class="btn btn-ghost" href="https://www.youtube.com/@Z.ROOYAL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg> یوتیوب</a>
